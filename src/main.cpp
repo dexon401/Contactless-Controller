@@ -30,6 +30,7 @@ void setup() {
     Wire.begin();
     Wire.setClock(400000);
 
+    // инициализация сенсоров
     for (int i = 0; i < NUM_SENSORS; i++) {
         pinMode(xshut[i], OUTPUT);
         digitalWrite(xshut[i], LOW);
